@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harsuminder K. Gill | PhD & MScAC Candidate</title>
+    <meta name="description" content="PhD researcher in Sequential Modeling transitioning to applied GenAI engineering. MScAC student at University of Toronto.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    },
+                }
+            }
+        }
+    </script>
+    
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-slate-900 text-white antialiased">
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-slate-900/80 backdrop-blur-md border-b border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex-shrink-0">
+                    <a href="#hero" class="text-xl font-bold text-white hover:text-teal-400 transition-colors">Harsuminder</a>
+                </div>
+                <button id="nav-toggle" class="md:hidden flex flex-col gap-1.5 p-2 text-white" aria-label="Toggle navigation">
+                    <span class="block w-6 h-0.5 bg-white transition-all"></span>
+                    <span class="block w-6 h-0.5 bg-white transition-all"></span>
+                    <span class="block w-6 h-0.5 bg-white transition-all"></span>
+                </button>
+                <ul id="nav-menu" class="hidden md:flex items-center space-x-8">
+                    <li><a href="#about" class="text-slate-300 hover:text-teal-400 transition-colors text-sm font-medium">About</a></li>
+                    <li><a href="#projects" class="text-slate-300 hover:text-teal-400 transition-colors text-sm font-medium">Projects</a></li>
+                    <li><a href="#research" class="text-slate-300 hover:text-teal-400 transition-colors text-sm font-medium">Research</a></li>
+                    <li><a href="#skills" class="text-slate-300 hover:text-teal-400 transition-colors text-sm font-medium">Skills</a></li>
+                    <li><a href="#contact" class="text-slate-300 hover:text-teal-400 transition-colors text-sm font-medium">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden border-t border-slate-800 bg-slate-900/95 backdrop-blur-md">
+            <div class="px-4 pt-2 pb-3 space-y-1">
+                <a href="#about" class="block px-3 py-2 text-slate-300 hover:text-teal-400 hover:bg-slate-800 rounded-md text-sm font-medium">About</a>
+                <a href="#projects" class="block px-3 py-2 text-slate-300 hover:text-teal-400 hover:bg-slate-800 rounded-md text-sm font-medium">Projects</a>
+                <a href="#research" class="block px-3 py-2 text-slate-300 hover:text-teal-400 hover:bg-slate-800 rounded-md text-sm font-medium">Research</a>
+                <a href="#skills" class="block px-3 py-2 text-slate-300 hover:text-teal-400 hover:bg-slate-800 rounded-md text-sm font-medium">Skills</a>
+                <a href="#contact" class="block px-3 py-2 text-slate-300 hover:text-teal-400 hover:bg-slate-800 rounded-md text-sm font-medium">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Infinite Scrolling Ribbon -->
+    <div class="mt-16 bg-slate-800/50 border-y border-slate-700/50 overflow-hidden">
+        <div class="marquee-container">
+            <div class="marquee-content font-mono text-sm text-slate-300 py-3 whitespace-nowrap">
+                <span class="inline-block mr-12">Generative AI</span>
+                <span class="inline-block mx-4 text-teal-400">•</span>
+                <span class="inline-block mr-12">RAG Pipelines</span>
+                <span class="inline-block mx-4 text-teal-400">•</span>
+                <span class="inline-block mr-12">Agentic Workflows</span>
+                <span class="inline-block mx-4 text-teal-400">•</span>
+                <span class="inline-block mr-12">Financial ML</span>
+                <span class="inline-block mx-4 text-teal-400">•</span>
+                <span class="inline-block mr-12">Sequential Modeling</span>
+                <span class="inline-block mx-4 text-teal-400">•</span>
+                <span class="inline-block mr-12">Fraud Detection</span>
+                <span class="inline-block mx-4 text-teal-400">•</span>
+                <span class="inline-block mr-12">Graph Networks</span>
+                <span class="inline-block mx-4 text-teal-400">•</span>
+                <!-- Duplicate for seamless loop -->
+                <span class="inline-block mr-12">Generative AI</span>
+                <span class="inline-block mx-4 text-teal-400">•</span>
+                <span class="inline-block mr-12">RAG Pipelines</span>
+                <span class="inline-block mx-4 text-teal-400">•</span>
+                <span class="inline-block mr-12">Agentic Workflows</span>
+                <span class="inline-block mx-4 text-teal-400">•</span>
+                <span class="inline-block mr-12">Financial ML</span>
+                <span class="inline-block mx-4 text-teal-400">•</span>
+                <span class="inline-block mr-12">Sequential Modeling</span>
+                <span class="inline-block mx-4 text-teal-400">•</span>
+                <span class="inline-block mr-12">Fraud Detection</span>
+                <span class="inline-block mx-4 text-teal-400">•</span>
+                <span class="inline-block mr-12">Graph Networks</span>
+                <span class="inline-block mx-4 text-teal-400">•</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="hero" class="pt-20 pb-16 md:pt-24 md:pb-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <!-- Left: Text Content -->
+                <div class="space-y-6">
+                    <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight">
+                        Bridging Deep Research with Industrial AI
+                    </h1>
+                    <h2 class="text-xl md:text-2xl font-semibold text-teal-400">
+                        PhD Researcher & MScAC Candidate specializing in Generative AI, Sequential Modeling, and Financial ML.
+                    </h2>
+                    <p class="text-lg text-slate-300 leading-relaxed max-w-2xl">
+                        Transitioning from a strong foundation in RNNs and LSTMs to building state-of-the-art Agents and RAG systems for the Canadian tech landscape.
+                    </p>
+                    <div class="flex flex-wrap gap-4 pt-4">
+                        <a href="https://github.com/Harsuminder" target="_blank" rel="noopener noreferrer" class="px-6 py-3 bg-teal-500 hover:bg-teal-600 text-white font-mono text-sm font-medium rounded-md transition-all duration-200 hover:shadow-lg hover:shadow-teal-500/50 hover:-translate-y-0.5">
+                            View GitHub
+                        </a>
+                        <a href="#resume.pdf" download class="px-6 py-3 bg-transparent border-2 border-slate-600 hover:border-teal-400 text-white font-mono text-sm font-medium rounded-md transition-all duration-200 hover:text-teal-400">
+                            Download Resume
+                        </a>
+                    </div>
+                </div>
+                <!-- Right: Profile Image -->
+                <div class="flex justify-center md:justify-end">
+                    <div class="profile-image-wrapper">
+                        <img src="profile.jpg" alt="Harsuminder K. Gill" class="profile-image object-cover">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Medium Articles Carousel -->
+    <section id="medium-articles" class="py-12 bg-slate-900/95 border-y border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h3 class="text-center text-xl font-semibold text-teal-400 mb-8 font-mono">
+                Featured Articles
+            </h3>
+            <div class="articles-carousel-container overflow-hidden relative">
+                <div class="articles-carousel-content flex gap-6">
+                    <!-- Articles will be populated via JavaScript -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-16 md:py-20 bg-slate-800/30">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center gap-4 mb-12">
+                <span class="font-mono text-teal-400 text-lg font-semibold">01.</span>
+                <h2 class="text-3xl md:text-4xl font-bold text-white">About</h2>
+                <div class="flex-1 h-px bg-slate-700"></div>
+            </div>
+            <div class="prose prose-invert prose-lg max-w-none">
+                <p class="text-slate-300 leading-relaxed mb-6">
+                    I am a Computer Science PhD holder and current MScAC student at the University of Toronto. My journey began in deep research, where I specialized in sequential modeling and deep neural networks, earning a Gold Medal during my Masters and publishing impactful research with a cumulative impact factor of 8.1.
+                </p>
+                <p class="text-slate-300 leading-relaxed">
+                    In 2022, I moved to Canada to bridge the gap between theoretical research and real-world application. While my PhD gave me the rigor to understand how models work, my current focus is on deploying them. I am passionately reskilling in Generative AI—building RAG pipelines, optimizing LLMs with LangChain, and designing Explainable AI (NAMs) for high-stakes sectors like Fintech and Healthcare. I combine the discipline of a researcher with the agility of a software engineer.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section (Bento Grid) -->
+    <section id="projects" class="py-16 md:py-20 bg-slate-800/30">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center gap-4 mb-12">
+                <span class="font-mono text-teal-400 text-lg font-semibold">02.</span>
+                <h2 class="text-3xl md:text-4xl font-bold text-white">Projects</h2>
+                <div class="flex-1 h-px bg-slate-700"></div>
+            </div>
+            
+            <!-- Bento Grid -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Card 1: Enterprise RAG & Agentic Workflow (Large/Featured) -->
+                <div class="lg:col-span-2 bg-slate-800/50 border border-slate-700 rounded-xl p-8 hover:border-teal-400/50 transition-all duration-200 hover:shadow-lg hover:shadow-teal-500/10 hover:-translate-y-1">
+                    <div class="flex items-start justify-between mb-4">
+                        <div class="text-3xl">🤖</div>
+                    </div>
+                    <h3 class="text-2xl font-bold text-white mb-3">Enterprise RAG & Agentic Workflow</h3>
+                    <p class="text-slate-300 mb-6 leading-relaxed">
+                        Designed end-to-end RAG pipelines using LangChain and Hugging Face to retrieve and synthesize complex data. Focused on optimizing context retrieval for chatbot applications.
+                    </p>
+                    <div class="flex flex-wrap gap-2 mb-4">
+                        <span class="px-3 py-1 bg-slate-700/50 text-slate-300 text-xs font-mono rounded border border-slate-600">LangChain</span>
+                        <span class="px-3 py-1 bg-slate-700/50 text-slate-300 text-xs font-mono rounded border border-slate-600">Hugging Face</span>
+                        <span class="px-3 py-1 bg-slate-700/50 text-slate-300 text-xs font-mono rounded border border-slate-600">Python</span>
+                    </div>
+                    <div class="text-xs text-teal-400 font-mono">Recent Upskilling & Application</div>
+                </div>
+
+                <!-- Card 2: Outbreak Role Index (ORI) -->
+                <div class="bg-slate-800/50 border border-slate-700 rounded-xl p-8 hover:border-teal-400/50 transition-all duration-200 hover:shadow-lg hover:shadow-teal-500/10 hover:-translate-y-1">
+                    <div class="flex items-start justify-between mb-4">
+                        <div class="text-3xl">🦠</div>
+                    </div>
+                    <h3 class="text-2xl font-bold text-white mb-3">Outbreak Role Index (ORI)</h3>
+                    <p class="text-slate-300 mb-6 leading-relaxed">
+                        Developed a novel graph-network metric to identify critical "super-spreader" nodes during infectious disease outbreaks. Published in a high-impact journal and listed in the NLM COVID-19 repository.
+                    </p>
+                    <div class="flex flex-wrap gap-2 mb-4">
+                        <span class="px-3 py-1 bg-slate-700/50 text-slate-300 text-xs font-mono rounded border border-slate-600">Graph Theory</span>
+                        <span class="px-3 py-1 bg-slate-700/50 text-slate-300 text-xs font-mono rounded border border-slate-600">Network Analysis</span>
+                        <span class="px-3 py-1 bg-slate-700/50 text-slate-300 text-xs font-mono rounded border border-slate-600">Predictive ML</span>
+                    </div>
+                    <div class="text-xs text-teal-400 font-mono">PhD Research (Applied)</div>
+                </div>
+
+                <!-- Card 3: Foundation Models for Tabular Data -->
+                <div class="md:col-span-2 lg:col-span-3 bg-slate-800/50 border border-slate-700 rounded-xl p-8 hover:border-teal-400/50 transition-all duration-200 hover:shadow-lg hover:shadow-teal-500/10 hover:-translate-y-1">
+                    <div class="flex items-start justify-between mb-4">
+                        <div class="text-3xl">📊</div>
+                    </div>
+                    <h3 class="text-2xl font-bold text-white mb-3">Foundation Models for Tabular Data</h3>
+                    <p class="text-slate-300 mb-6 leading-relaxed">
+                        Researching the application of "Transfer Learning" concepts to tabular data in Finance and Healthcare, aiming to create robust pre-trained models for fraud detection and risk assessment.
+                    </p>
+                    <div class="flex flex-wrap gap-2 mb-4">
+                        <span class="px-3 py-1 bg-slate-700/50 text-slate-300 text-xs font-mono rounded border border-slate-600">Deep Learning</span>
+                        <span class="px-3 py-1 bg-slate-700/50 text-slate-300 text-xs font-mono rounded border border-slate-600">Tabular Transformers</span>
+                    </div>
+                    <div class="text-xs text-teal-400 font-mono">Current Research Focus</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Research Section -->
+    <section id="research" class="py-16 md:py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center gap-4 mb-12">
+                <span class="font-mono text-teal-400 text-lg font-semibold">03.</span>
+                <h2 class="text-3xl md:text-4xl font-bold text-white">Research & Publications</h2>
+                <div class="flex-1 h-px bg-slate-700"></div>
+            </div>
+            
+            <!-- Research Impact Stats -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6 mb-16">
+                <div class="bg-slate-800/50 border border-slate-700 rounded-lg p-6 text-center hover:border-teal-400/50 transition-all duration-200">
+                    <div class="text-4xl mb-2">📄</div>
+                    <div class="text-3xl md:text-4xl font-bold text-teal-400 font-mono mb-1">6</div>
+                    <div class="text-sm text-slate-400">Publications</div>
+                </div>
+                <div class="bg-slate-800/50 border border-slate-700 rounded-lg p-6 text-center hover:border-teal-400/50 transition-all duration-200">
+                    <div class="text-4xl mb-2">⭐</div>
+                    <div class="text-3xl md:text-4xl font-bold text-teal-400 font-mono mb-1">8.1</div>
+                    <div class="text-sm text-slate-400">Impact Factor</div>
+                </div>
+                <div class="bg-slate-800/50 border border-slate-700 rounded-lg p-6 text-center hover:border-teal-400/50 transition-all duration-200">
+                    <div class="text-4xl mb-2">📚</div>
+                    <div class="text-3xl md:text-4xl font-bold text-teal-400 font-mono mb-1">~95</div>
+                    <div class="text-sm text-slate-400">Citations</div>
+                </div>
+                <div class="bg-slate-800/50 border border-slate-700 rounded-lg p-6 text-center hover:border-teal-400/50 transition-all duration-200">
+                    <div class="text-4xl mb-2">📊</div>
+                    <div class="text-3xl md:text-4xl font-bold text-teal-400 font-mono mb-1">4</div>
+                    <div class="text-sm text-slate-400">h-index</div>
+                </div>
+            </div>
+
+            <div id="publications-content" class="max-w-4xl">
+                <!-- Publications loaded from script.js -->
+            </div>
+            
+            <div class="mt-12 text-center">
+                <a href="https://scholar.google.com/citations?user=R-anAR8AAAAJ&hl=en&oi=ao" 
+                   target="_blank" 
+                   rel="noopener noreferrer" 
+                   class="inline-flex items-center gap-2 text-teal-400 hover:text-teal-300 font-mono text-sm transition-colors">
+                    View full list on Google Scholar →
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-16 md:py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center gap-4 mb-12">
+                <span class="font-mono text-teal-400 text-lg font-semibold">04.</span>
+                <h2 class="text-3xl md:text-4xl font-bold text-white">Skills & Technologies</h2>
+                <div class="flex-1 h-px bg-slate-700"></div>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Generative AI -->
+                <div class="bg-slate-800/50 border border-slate-700 rounded-xl p-6">
+                    <h3 class="text-xl font-bold text-white mb-4">Generative AI</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-2 bg-slate-700/50 text-slate-300 text-sm font-mono rounded border border-slate-600">RAG Pipelines</span>
+                        <span class="px-3 py-2 bg-slate-700/50 text-slate-300 text-sm font-mono rounded border border-slate-600">LangChain</span>
+                        <span class="px-3 py-2 bg-slate-700/50 text-slate-300 text-sm font-mono rounded border border-slate-600">Hugging Face</span>
+                        <span class="px-3 py-2 bg-slate-700/50 text-slate-300 text-sm font-mono rounded border border-slate-600">Transformers</span>
+                        <span class="px-3 py-2 bg-slate-700/50 text-slate-300 text-sm font-mono rounded border border-slate-600">OpenAI API</span>
+                    </div>
+                </div>
+
+                <!-- Core ML & Deep Learning -->
+                <div class="bg-slate-800/50 border border-slate-700 rounded-xl p-6">
+                    <h3 class="text-xl font-bold text-white mb-4">Core ML & Deep Learning</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-2 bg-slate-700/50 text-slate-300 text-sm font-mono rounded border border-slate-600">PyTorch</span>
+                        <span class="px-3 py-2 bg-slate-700/50 text-slate-300 text-sm font-mono rounded border border-slate-600">RNNs/LSTMs</span>
+                        <span class="px-3 py-2 bg-slate-700/50 text-slate-300 text-sm font-mono rounded border border-slate-600">Graph Neural Networks (GNNs)</span>
+                        <span class="px-3 py-2 bg-slate-700/50 text-slate-300 text-sm font-mono rounded border border-slate-600">Tabular Foundation Models</span>
+                    </div>
+                </div>
+
+                <!-- Data & Tools -->
+                <div class="bg-slate-800/50 border border-slate-700 rounded-xl p-6">
+                    <h3 class="text-xl font-bold text-white mb-4">Data & Tools</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-2 bg-slate-700/50 text-slate-300 text-sm font-mono rounded border border-slate-600">Python</span>
+                        <span class="px-3 py-2 bg-slate-700/50 text-slate-300 text-sm font-mono rounded border border-slate-600">SQL</span>
+                        <span class="px-3 py-2 bg-slate-700/50 text-slate-300 text-sm font-mono rounded border border-slate-600">Scikit-learn</span>
+                        <span class="px-3 py-2 bg-slate-700/50 text-slate-300 text-sm font-mono rounded border border-slate-600">Vector Databases</span>
+                    </div>
+                </div>
+
+                <!-- Domain Interest -->
+                <div class="bg-slate-800/50 border border-slate-700 rounded-xl p-6">
+                    <h3 class="text-xl font-bold text-white mb-4">Domain Interest</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-2 bg-slate-700/50 text-slate-300 text-sm font-mono rounded border border-slate-600">Fintech (Fraud/AML)</span>
+                        <span class="px-3 py-2 bg-slate-700/50 text-slate-300 text-sm font-mono rounded border border-slate-600">Healthcare</span>
+                        <span class="px-3 py-2 bg-slate-700/50 text-slate-300 text-sm font-mono rounded border border-slate-600">Industrial Automation</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 md:py-20 bg-slate-800/30">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p class="font-mono text-teal-400 text-sm mb-4">05. What's Next?</p>
+            <h2 class="text-3xl md:text-4xl font-bold text-white mb-6">Get In Touch</h2>
+            <p class="text-lg text-slate-300 mb-8 max-w-2xl mx-auto">
+                I'm currently looking for new opportunities in GenAI and Applied Machine Learning. 
+                Whether you have a question or just want to say hi, I'll try my best to get back to you!
+            </p>
+            <a href="mailto:harsuminder@example.com" class="inline-block px-6 py-3 bg-teal-500 hover:bg-teal-600 text-white font-mono text-sm font-medium rounded-md transition-all duration-200 hover:shadow-lg hover:shadow-teal-500/50 hover:-translate-y-0.5 mb-8">
+                Say Hello
+            </a>
+            <div class="flex justify-center gap-6 flex-wrap">
+                <a href="https://github.com/Harsuminder" 
+                   target="_blank" 
+                   rel="noopener noreferrer" 
+                   class="px-4 py-2 border border-slate-600 hover:border-teal-400 text-slate-300 hover:text-teal-400 font-mono text-sm rounded transition-all duration-200">
+                    GitHub
+                </a>
+                <a href="https://www.linkedin.com/in/harsuminder/" 
+                   target="_blank" 
+                   rel="noopener noreferrer" 
+                   class="px-4 py-2 border border-slate-600 hover:border-teal-400 text-slate-300 hover:text-teal-400 font-mono text-sm rounded transition-all duration-200">
+                    LinkedIn
+                </a>
+                <a href="https://scholar.google.com/citations?user=R-anAR8AAAAJ&hl=en&oi=ao" 
+                   target="_blank" 
+                   rel="noopener noreferrer" 
+                   class="px-4 py-2 border border-slate-600 hover:border-teal-400 text-slate-300 hover:text-teal-400 font-mono text-sm rounded transition-all duration-200">
+                    Scholar
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-8 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p class="font-mono text-sm text-slate-400">
+                &copy; <span id="current-year">2025</span> Harsuminder. Built with care.
+            </p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
